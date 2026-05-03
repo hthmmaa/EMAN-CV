@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "name_en": "Eman Fawzy",
+    "name_ar": "إيمان فوزي",
+    "title_en": "B.Sc. Architecture · Ain Shams University",
+    "title_ar": "بكالوريوس هندسة معمارية · جامعة عين شمس",
+    "eyebrow_en": "Architect · Designer · Visualizer",
+    "eyebrow_ar": "مهندسة معمارية · مصممة · مُشغّلة رسوميات",
+    "intro_en": "A dedicated architect with over a decade of experience across academic, institutional, and independent design practice. Specialising in 3D visualisation, AutoCAD drafting, and interior & exterior design—bringing architectural visions to life with precision and elegance.",
+    "intro_ar": "مهندسة معمارية متخصصة بخبرة تزيد عن عقد في الممارسة الأكاديمية والمؤسسية والمستقلة. متخصصة في التصوير ثلاثي الأبعاد، ورسومات الأوتوكاد، والتصميم الداخلي والخارجي.",
+    "nav_logo": "EF / Architect",
+    "stat1_num": "12+", "stat1_label": "Years",
+    "stat2_num": "50+", "stat2_label": "Projects",
+    "stat3_num": "5",  "stat3_label": "Certifications"
+  },
+  "contact": {
+    "phone": "+966 950 004 308",
+    "email": "arch_eman.fawzy@yahoo.com",
+    "location_en": "Al Yarmouk, Riyadh, Saudi Arabia",
+    "location_ar": "اليرموك، الرياض، المملكة العربية السعودية",
+    "whatsapp": "966950004308",
+    "whatsapp_message": "Hello Eman, I saw your portfolio and would like to discuss a project.",
+    "availability_en": "Open to full-time & freelance roles",
+    "availability_ar": "متاحة للعمل الكامل والمستقل"
+  },
+  "about": {
+    "p1_en": "With a Bachelor's degree in Architecture from the Faculty of Engineering, Shubra, and a completed Pre-Master's at Ain Shams University, I bring both academic rigour and practical versatility to every project I undertake.",
+    "p1_ar": "حاصلة على بكالوريوس الهندسة المعمارية من كلية هندسة شبرا، وأتممت مرحلة الماجستير التمهيدي في جامعة عين شمس.",
+    "p2_en": "My work spans academic instruction, technical drawing, and freelance visualisation for diverse clients across the region. I hold multiple certifications in AutoCAD, 3ds Max, and Photoshop.",
+    "p2_ar": "يمتد عملي ليشمل التدريس الأكاديمي، والرسم الفني، والتصوير المستقل لعملاء متنوعين عبر المنطقة.",
+    "p3_en": "Fluent in Arabic and English, I operate comfortably across cultural and professional contexts, currently based in Riyadh and available for new opportunities.",
+    "p3_ar": "أجيد اللغتين العربية والإنجليزية، وأعمل باحترافية في السياقات الثقافية والمهنية المختلفة، ومقيمة حالياً في الرياض."
+  },
+  "experience": [
+    {
+      "period": "2015 – Present",
+      "role_en": "Freelance Architect & Visualiser",
+      "role_ar": "مهندسة معمارية مستقلة ومُصوِّرة معمارية",
+      "company_en": "Independent Practice",
+      "company_ar": "ممارسة مستقلة",
+      "desc_en": "Interior and exterior 3D rendering using 3ds Max; AutoCAD technical drawings; design consultancy for diverse clients across architectural offices in Egypt and Saudi Arabia.",
+      "desc_ar": "تصوير ثلاثي الأبعاد للمساحات الداخلية والخارجية باستخدام 3ds Max؛ رسومات أوتوكاد الفنية؛ استشارات تصميم لعملاء متنوعين في مصر والمملكة العربية السعودية."
+    },
+    {
+      "period": "2013 – 2014",
+      "role_en": "Architecture Demonstrator",
+      "role_ar": "معيدة في قسم العمارة",
+      "company_en": "El-Salam Institute",
+      "company_ar": "معهد السلام",
+      "desc_en": "Facilitated studio sessions for undergraduate architecture students, supporting project development and technical drawing instruction.",
+      "desc_ar": "أدارت جلسات الاستوديو لطلاب الهندسة المعمارية في المرحلة الجامعية، ودعمت تطوير المشاريع وتعليم الرسم الفني."
+    },
+    {
+      "period": "2011 – 2013",
+      "role_en": "Architecture Demonstrator",
+      "role_ar": "معيدة في قسم العمارة",
+      "company_en": "El-Asher University",
+      "company_ar": "جامعة العاشر",
+      "desc_en": "Delivered academic guidance in architectural design fundamentals, supporting students in design critique and technical documentation.",
+      "desc_ar": "قدّمت التوجيه الأكاديمي في أسس التصميم المعماري، ودعمت الطلاب في نقد التصميم والتوثيق الفني."
+    }
+  ],
+  "skills": [
+    { "name_en": "AutoCAD", "name_ar": "أوتوكاد", "level": 95 },
+    { "name_en": "3ds Max", "name_ar": "ثري دي ماكس", "level": 90 },
+    { "name_en": "Photoshop", "name_ar": "فوتوشوب", "level": 88 },
+    { "name_en": "Interior Design", "name_ar": "التصميم الداخلي", "level": 85 },
+    { "name_en": "Architectural Drawing", "name_ar": "الرسم المعماري", "level": 92 },
+    { "name_en": "Exterior Rendering", "name_ar": "التصوير الخارجي", "level": 87 },
+    { "name_en": "Microsoft Office", "name_ar": "مايكروسوفت أوفيس", "level": 80 },
+    { "name_en": "Project Presentation", "name_ar": "عروض المشاريع", "level": 82 }
+  ],
+  "certificates": [
+    { "title": "AutoCAD", "meta_en": "Cairo University — Faculty of Engineering", "meta_ar": "جامعة القاهرة — كلية الهندسة", "grade": "Excellent · 2008" },
+    { "title": "Photoshop", "meta_en": "Professional Training Course", "meta_ar": "دورة تدريبية احترافية", "grade": "Excellent · 2008" },
+    { "title": "3ds Max", "meta_en": "Cairo University — Faculty of Engineering", "meta_ar": "جامعة القاهرة — كلية الهندسة", "grade": "Excellent · 2008" },
+    { "title": "PhotoCAD", "meta_en": "Cairo University — Faculty of Engineering", "meta_ar": "جامعة القاهرة — كلية الهندسة", "grade": "Excellent · 2009" },
+    { "title": "Site Training", "meta_en": "Arab Contractors — Osman Ahmed Osman", "meta_ar": "المقاولون العرب — عثمان أحمد عثمان", "grade": "Very Good · 2008" },
+    { "title": "Certificate of Merit", "meta_en": "Faculty of Engineering Shubra", "meta_ar": "كلية هندسة شبرا", "grade": "First Place · 2009–2010" }
+  ],
+  "education": [
+    {
+      "period": "2006–2011",
+      "degree_en": "B.Sc. Architecture",
+      "degree_ar": "بكالوريوس الهندسة المعمارية",
+      "school_en": "Faculty of Engineering Shubra, Egypt",
+      "school_ar": "كلية هندسة شبرا، مصر",
+      "desc_en": "Comprehensive programme covering architectural design, structural systems, history of architecture, urban planning, and technical drawing. Graduated with distinction.",
+      "desc_ar": "برنامج شامل يغطي التصميم المعماري والأنظمة الإنشائية وتاريخ العمارة والتخطيط العمراني والرسم الفني. تخرجت بامتياز."
+    },
+    {
+      "period": "Post-2011",
+      "degree_en": "Pre-Master in Architecture",
+      "degree_ar": "دراسات ما قبل الماجستير في العمارة",
+      "school_en": "Ain Shams University, Cairo",
+      "school_ar": "جامعة عين شمس، القاهرة",
+      "desc_en": "Advanced coursework in architectural theory, research methodology, and design thesis preparation.",
+      "desc_ar": "دراسات متقدمة في النظرية المعمارية ومنهجية البحث وإعداد رسالة التصميم."
+    }
+  ]
+}

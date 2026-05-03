@@ -1,0 +1,82 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+locale: en
+
+collections:
+  - name: "site"
+    label: "Site Settings"
+    files:
+      - name: "content"
+        label: "Portfolio Content"
+        file: "content.json"
+        fields:
+          - label: "Meta / Hero"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Name (English)", name: "name_en", widget: "string" }
+              - { label: "Name (Arabic)", name: "name_ar", widget: "string" }
+              - { label: "Title (English)", name: "title_en", widget: "string" }
+              - { label: "Title (Arabic)", name: "title_ar", widget: "string" }
+              - { label: "Eyebrow Text (EN)", name: "eyebrow_en", widget: "string" }
+              - { label: "Intro (EN)", name: "intro_en", widget: "text" }
+              - { label: "Intro (AR)", name: "intro_ar", widget: "text" }
+
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Location (EN)", name: "location_en", widget: "string" }
+              - { label: "WhatsApp Number", name: "whatsapp", widget: "string" }
+              - { label: "WhatsApp Message", name: "whatsapp_message", widget: "text" }
+
+          - label: "About"
+            name: "about"
+            widget: "object"
+            fields:
+              - { label: "Paragraph 1 (EN)", name: "p1_en", widget: "text" }
+              - { label: "Paragraph 2 (EN)", name: "p2_en", widget: "text" }
+              - { label: "Paragraph 3 (EN)", name: "p3_en", widget: "text" }
+              - { label: "Paragraph 1 (AR)", name: "p1_ar", widget: "text" }
+
+          - label: "Experience"
+            name: "experience"
+            widget: "list"
+            fields:
+              - { label: "Period", name: "period", widget: "string" }
+              - { label: "Role (EN)", name: "role_en", widget: "string" }
+              - { label: "Role (AR)", name: "role_ar", widget: "string" }
+              - { label: "Company (EN)", name: "company_en", widget: "string" }
+              - { label: "Description (EN)", name: "desc_en", widget: "text" }
+
+          - label: "Skills"
+            name: "skills"
+            widget: "list"
+            fields:
+              - { label: "Skill (EN)", name: "name_en", widget: "string" }
+              - { label: "Skill (AR)", name: "name_ar", widget: "string" }
+              - { label: "Level (0–100)", name: "level", widget: "number", min: 0, max: 100 }
+
+          - label: "Certificates"
+            name: "certificates"
+            widget: "list"
+            fields:
+              - { label: "Certificate Name", name: "title", widget: "string" }
+              - { label: "Institution (EN)", name: "meta_en", widget: "string" }
+              - { label: "Grade / Year", name: "grade", widget: "string" }
+
+          - label: "Education"
+            name: "education"
+            widget: "list"
+            fields:
+              - { label: "Period", name: "period", widget: "string" }
+              - { label: "Degree (EN)", name: "degree_en", widget: "string" }
+              - { label: "School (EN)", name: "school_en", widget: "string" }
+              - { label: "Description (EN)", name: "desc_en", widget: "text" }
